@@ -68,11 +68,12 @@ python metrics.py \
 If you find this work useful, please cite:
 
 ```bibtex
-@inproceedings{jeong26sharpgs,
-    title       = {{SharpGS: Sharpness-Preserving 3D Gaussian Splatting with Differentiable Blur-Driven Density Control}},
-    author      = {Jeong, Moonsoo and Kim, Dongbeen and Kim, Minseong and Lee, Sungkil},
-    booktitle   = {(Provisionally accepted to) European Conference on Computer Vision (ECCV)},
-    year        = {2026}
+@inproceedings{jeong26:sharpgs,
+  title={{SharpGS: Sharpness-Preserving 3D Gaussian Splatting with Differentiable Blur-Driven Density Control}},
+  author={Moonsoo Jeong and Dongbeen Kim and Minseong Kim and Sungkil Lee},
+  booktitle={{European Conf. Computer Vision (ECCV) 2026}},
+  pages={191-209},
+  year={2026}
 }
 ```
 

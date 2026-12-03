@@ -1,0 +1,8 @@
+*.pyc
+.vscode
+output
+build
+**/*.egg-info
+**/dist
+tensorboard_3d
+screenshots
