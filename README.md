@@ -1,6 +1,6 @@
 # SharpGS: Sharpness-Preserving 3D Gaussian Splatting with Differentiable Blur-Driven Density Control (ECCV 2026)<br><sub>Official Implementation</sub><br>
 
-This repository contains the official dateset and code in the following paper:
+This repository contains the official dataset and code for the following paper:
 
 [SharpGS: Sharpness-Preserving 3D Gaussian Splatting with Differentiable Blur-Driven Density Control](https://cg.skku.edu/pub/2026-jeong-eccv-sharpgs)
 
@@ -44,7 +44,7 @@ python train-sharpgs.py \
 
 - `{gpu_idx}`: GPU index to use  
 - `{dataset_dir}`: Path to dataset
-- `{output_dir}`: Directory to stored the trained model
+- `{output_dir}`: Directory to store the trained model
 - `images` or `images_{scale}`: Directory of original images or scaled images, aligned with the resolution settings adopted in the official 3DGS results.
   - **Mip-NeRF360 datasets**  
     Following the official 3DGS settings, scenes require down-scaled images:
@@ -78,4 +78,4 @@ If you find this work useful, please cite:
 ```
 
 ## Acknowledgement
-This repository is based on the [3DGS](https://github.com/graphdeco-inria/gaussian-splatting). Thanks for their awesome work.
+This repository is based on the official implementation of [3DGS](https://github.com/graphdeco-inria/gaussian-splatting). Thanks for their awesome work.
